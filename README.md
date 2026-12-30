@@ -1,91 +1,124 @@
-# Vicky Yadav | Full Stack Developer
+# Vicky Yadav
+### Full Stack Developer | Java • Spring Boot • React.js • Next.js
 
-Building scalable web applications, modern eCommerce platforms, and business-focused digital solutions.
+Building modern applications. Engineering scalable solutions. Turning ideas into digital products.
 
-I'm a Full Stack Developer specializing in designing, developing, and deploying modern web applications. I enjoy working across frontend and backend technologies, building reliable APIs, integrating third-party services, and delivering production-ready solutions.
+I'm a Full Stack Developer passionate about developing responsive web applications, robust backend systems, and business-oriented digital solutions. My experience spans frontend development, backend engineering, database management, API integrations, and application deployment.
 
-### Technical Expertise
+---
 
-**Backend**
-- Java
-- Spring Boot
-- Hibernate & JPA
-- REST API Development
-- MySQL & MongoDB
+## About Me
+
+- Full Stack Developer with hands-on experience in web application development.
+- Working with Java, Spring Boot, React.js, and Next.js.
+- Interested in scalable architecture and clean, maintainable code.
+- Experienced in eCommerce workflows, business applications, and third-party integrations.
+- Focused on continuous learning and engineering better digital experiences.
+
+---
+
+## Tech Stack
+
+**Languages**
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
 **Frontend**
-- React.js
-- Next.js
-- JavaScript (ES6+)
-- HTML5 & CSS3
-- Bootstrap
 
-**Cloud & DevOps**
-- AWS
-- Vercel
-- Railway
-- Docker
-- Git & GitHub
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
 
-**Integrations**
-- Razorpay
-- Shiprocket
-- Payment Gateway Integration
-- Third-party API Integration
+**Backend & Database**
 
----
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 
-### Featured Projects
+**Cloud & Tools**
 
-#### 01. VINZINO — eCommerce Platform
-
-A modern eCommerce platform developed to deliver a seamless online shopping experience, with product management, shopping workflows, and integrated commerce functionality.
-
-**Technologies:** Next.js, React.js, Java, Spring Boot, MySQL, REST APIs.
-
-**Live Website:** https://vinzino.in
-
-**Repository:** Private
-
-#### 02. MrVistaarNet — Corporate Website
-
-A modern corporate website built to establish a professional digital presence and showcase business services, company information, and online engagement.
-
-**Technologies:** Next.js, React.js, JavaScript, CSS.
-
-**Repository:** Private
-
-#### 03. MrVistaarNet — Internal Dashboard
-
-An internal business dashboard project focused on providing a centralized interface for business operations and administrative workflows.
-
-**Technologies:** React.js, JavaScript, Web Technologies.
-
-**Repository:** Private
-
-#### 04. Medvastr — Web Platform
-
-A dedicated web development project focused on building a professional digital platform for the Medvastr brand.
-
-**Repository:** Private
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
 ---
 
-### Engineering Focus
+## Featured Projects
 
-- Building maintainable and scalable application architectures.
-- Developing secure and efficient REST APIs.
-- Creating responsive and user-friendly interfaces.
-- Integrating payment, shipping, and third-party services.
-- Deploying and maintaining production applications.
-- Improving application performance and reliability.
+### 01. VINZINO — Fashion eCommerce Platform
+
+A modern online shopping experience featuring curated fashion collections for weddings, festivals and special occasions.
+
+![VINZINO Project](assets/projects/vinzino.png)
+
+**Technology:** Next.js · React.js · Java · Spring Boot · MySQL
+
+[🌐 Visit Live Website](https://vinzino.in)
 
 ---
 
-### Connect
+### 02. MrVistaarNet — Corporate Website
 
-**GitHub:** https://github.com/vickyyadav16
+A professional corporate website showcasing business services, digital capabilities and brand identity through a modern web experience.
 
-**Portfolio Projects:** Explore my featured projects above.
+![MrVistaarNet Corporate Website](assets/projects/mrvistaarnet.png)
 
-*Building, learning, and engineering better digital experiences.*
+**Project:** Corporate Web Development
+
+[🌐 Visit Website](https://mrvistaarnet.com)
+
+---
+
+### 03. MrVistaarNet — Internal Dashboard
+
+An internal business management interface designed to support HR operations, employee attendance, reporting and administrative workflows.
+
+![MrVistaarNet Dashboard](assets/projects/internal-dashboard.png)
+
+**Technology:** React.js
+
+[🌐 View Dashboard](https://mr-vistaar-net-dashboard.netlify.app/login)
+
+---
+
+### 04. Medvastr — Medical Apparel eCommerce Platform
+
+A modern eCommerce experience for professional medical apparel, featuring product discovery, shopping and category-based browsing.
+
+![Medvastr Project](assets/projects/medvastr.png)
+
+**Technology:** Next.js · React.js
+
+[🌐 Visit Live Website](https://medvarn.com)
+
+---
+
+*All project source code repositories are private.*
+
+## Engineering Focus
+
+- Full Stack Web Application Development
+- REST API Development and Integration
+- Responsive Frontend Engineering
+- Database Design and Management
+- Payment Gateway Integrations
+- Cloud Deployment and Application Maintenance
+
+---
+
+## Connect With Me
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/vickyyadav16)
+
+---
+
+<p align="center">
+  <b>BUILD • ENGINEER • INNOVATE</b>
+  <br/>
+  Creating technology that solves real-world problems.
+</p>
