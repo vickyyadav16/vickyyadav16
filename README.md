@@ -5,7 +5,7 @@
 <div align="center">
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,50:172554,100:0B1120&height=220&section=header&text=VICKY%20YADAV&fontSize=55&fontColor=FFFFFF&fontAlignY=38&desc=FULL%20STACK%20DEVELOPER%20%7C%20CLOUD%20%26%20ECOMMERCE%20ENGINEERING&descAlignY=60&descSize=17" width="100%" alt="Vicky Yadav portfolio banner"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0F172A,100:2563EB&amp;height=200&amp;section=header&amp;text=VICKY%20YADAV&amp;fontSize=50&amp;fontColor=FFFFFF" width="100%" alt="Vicky Yadav"/>
 </p>
 
 ### Engineering Digital Experiences. Building Scalable Solutions.
