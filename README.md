@@ -1,356 +1,381 @@
-# Vicky Yadav
-### Full Stack Developer | Cloud & eCommerce Solutions Engineer
+<!-- ===================================================== -->
+<!--                  VICKY YADAV PORTFOLIO                 -->
+<!-- ===================================================== -->
 
-**Java · Spring Boot · React.js · Next.js · AWS · MySQL · Cloud Infrastructure · API Integrations**
+<div align="center">
 
-I design, develop, integrate, and deploy modern web applications and end-to-end digital solutions.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1120,50:172554,100:2563EB&height=210&section=header&text=VICKY%20YADAV&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=FULL%20STACK%20DEVELOPER%20%7C%20CLOUD%20%26%20ECOMMERCE%20ENGINEERING&descAlignY=60&descSize=12" width="100%"/>
 
-I'm a Full Stack Developer with experience spanning frontend engineering, backend development, database architecture, cloud infrastructure, eCommerce platforms, third-party integrations, and digital business operations.
+### Engineering Digital Experiences. Building Scalable Solutions.
 
-My work involves building complete web solutions — from designing responsive user interfaces and developing REST APIs to configuring cloud environments, integrating payment and logistics services, and supporting online commerce operations.
+**Java | Spring Boot | React.js | Next.js | AWS | eCommerce | API Integrations**
 
-I enjoy solving practical business problems through technology, building maintainable applications, and connecting different systems into reliable digital ecosystems.
+<br/>
+
+<a href="https://github.com/vickyyadav16">
+<img src="https://img.shields.io/badge/GitHub-vickyyadav16-111827?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+<a href="https://vinzino.in">
+<img src="https://img.shields.io/badge/Featured_Project-VINZINO-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+</a>
+<a href="https://medvarn.com">
+<img src="https://img.shields.io/badge/Featured_Project-Medvastr-059669?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+</a>
+
+</div>
 
 ---
 
-# ABOUT ME
+## `01` — PROFESSIONAL PROFILE
 
-- Full Stack Developer specializing in Java, Spring Boot, React.js, and Next.js.
-- Experienced in developing frontend applications and backend REST APIs.
-- Working knowledge of AWS cloud infrastructure, application deployment, and hosting.
-- Experience with relational and NoSQL databases.
-- Familiar with eCommerce development, payment gateway integration, shipping automation, and marketplace operations.
-- Experience with third-party API integrations, email services, messaging platforms, and business automation.
-- Knowledge of digital marketing ecosystems, marketplace promotions, product SEO, and advertising platforms.
-- Interested in scalable application architecture, performance optimization, cloud technologies, and AI-powered solutions.
+I'm **Vicky Yadav**, a Full Stack Developer focused on designing, developing, integrating, and deploying modern digital applications.
+
+My experience covers the complete application development lifecycle — from frontend interfaces and backend services to database management, cloud infrastructure, third-party integrations, and eCommerce operations.
+
+I work across software engineering and digital commerce, combining development capabilities with practical knowledge of payment systems, logistics platforms, marketplace operations, and digital marketing ecosystems.
+
+**My engineering philosophy:** Build reliable systems, create intuitive experiences, integrate intelligently, and deliver solutions that solve real business problems.
+
+| Engineering Area | Core Technologies |
+|:---|:---|
+| Frontend Engineering | React.js, Next.js, JavaScript |
+| Backend Engineering | Java, Spring Boot, Hibernate, JPA |
+| Database Engineering | MySQL, MongoDB, Redis |
+| Cloud Infrastructure | AWS EC2, RDS, S3, CloudFront |
+| Deployment & Hosting | Vercel, Railway, Netlify, Render |
+| eCommerce Engineering | Custom stores, Shopify ecosystem |
+| Payment Integration | Razorpay, GoKwik ecosystem |
+| Logistics Integration | Shiprocket, Delhivery |
+| Business Communication | Resend, SMTP, MSG91 |
+| Digital Marketing | Meta Ads, Google Ads, Marketplace SEO |
 
 ---
 
-# TECHNICAL SKILLS & TECHNOLOGIES
+## `02` — TECHNOLOGY ECOSYSTEM
 
-## 01. Programming Languages
+<div align="center">
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+### FRONTEND ENGINEERING
 
-- Java fundamentals, OOP, Collections, Exception Handling.
-- JavaScript ES6+, asynchronous programming, and modern syntax.
-- HTML5, CSS3, responsive layouts, and web standards.
-- SQL queries, database operations, and relational data management.
+<img src="https://skillicons.dev/icons?i=react,nextjs,js,html,css,bootstrap&theme=dark" />
 
-## 02. Frontend Development
+### BACKEND ENGINEERING
 
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
+<img src="https://skillicons.dev/icons?i=java,spring,maven,hibernate&theme=dark" />
 
-- React.js component-based application development.
-- Next.js application development and routing.
-- Responsive and reusable UI components.
-- API integration and frontend-backend communication.
-- State management and form handling.
-- Dynamic pages, product interfaces, and dashboard development.
-- SEO-friendly web development and performance improvements.
-- Cross-device and cross-browser responsive design.
+### DATABASE & DATA MANAGEMENT
 
-## 03. Backend Development & APIs
+<img src="https://skillicons.dev/icons?i=mysql,mongodb,redis&theme=dark" />
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white)
-![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
+### CLOUD & DEVOPS
 
-- Java and Spring Boot application development.
-- RESTful API design and development.
-- Spring MVC, Hibernate, and JPA.
-- CRUD operations and business logic implementation.
+<img src="https://skillicons.dev/icons?i=aws,docker,vercel,git,github,linux&theme=dark" />
+
+### DEVELOPMENT TOOLS
+
+<img src="https://skillicons.dev/icons?i=idea,vscode,postman,git&theme=dark" />
+
+</div>
+
+---
+
+## `03` — CLOUD INFRASTRUCTURE & DEPLOYMENT
+
+Working with cloud platforms and deployment environments to host applications, manage infrastructure, and support production deployments.
+
+### Amazon Web Services
+
+| AWS Service | Technical Areas |
+|:---|:---|
+| Amazon EC2 | Virtual server provisioning, application hosting, server configuration |
+| Amazon RDS | Managed relational databases, database connectivity and configuration |
+| Amazon S3 | Object storage, application assets, static file hosting |
+| Amazon CloudFront | CDN, content delivery and distribution |
+| AWS Amplify | Frontend hosting and deployment workflows |
+| AWS Elastic Beanstalk | Application deployment and environment management |
+| AWS IAM | Access management and permissions concepts |
+
+### Additional Infrastructure
+
+- **Vercel:** Next.js frontend deployment and hosting.
+- **Railway:** Backend application hosting and environment configuration.
+- **Netlify:** Frontend hosting and deployment.
+- **Render:** Web service deployment.
+- **Cloudinary:** Media and image management.
+- **Docker:** Containerisation fundamentals.
+- **DNS & Domains:** Domain configuration, DNS records and deployment connectivity.
+
+### Infrastructure Engineering Focus
+
+- Frontend and backend deployment architecture.
+- Environment variable and configuration management.
+- Database and application connectivity.
+- Cloud storage and asset management.
+- Deployment troubleshooting and maintenance.
+- Infrastructure cost optimisation and hosting decisions.
+
+---
+
+## `04` — BACKEND ENGINEERING & API DEVELOPMENT
+
+**Java | Spring Boot | Hibernate | JPA | REST APIs | Maven**
+
+Technical capabilities:
+
+- Object-oriented programming and Java fundamentals.
+- Spring Boot application development.
+- RESTful API design and implementation.
+- Spring MVC and backend request handling.
+- Hibernate and JPA persistence.
+- CRUD operations and business logic.
 - Entity relationships and database integration.
 - Request validation and exception handling.
-- Authentication and authorization concepts.
-- API testing, debugging, and integration.
-- Backend service architecture and application maintenance.
+- Authentication and authorisation concepts.
+- Third-party API integration.
+- Backend troubleshooting and maintenance.
 
-## 04. Database & Data Management
+---
 
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+## `05` — DATABASE & DATA ARCHITECTURE
 
-- MySQL database design and management.
+**MySQL | MongoDB | Redis**
+
+- Relational database design and management.
+- SQL queries, joins, and data relationships.
+- Database schema and entity modelling.
+- Hibernate/JPA database connectivity.
 - MongoDB document-based data management.
-- Hibernate and JPA database integration.
-- SQL queries, joins, relationships, and indexing concepts.
-- Data modelling and schema management.
-- Database connectivity, optimization, and troubleshooting.
-- Redis caching concepts and application performance.
+- Data persistence and application integration.
+- Redis caching concepts.
+- Query and database performance considerations.
 
-## 05. Cloud Computing & Infrastructure
+---
 
-**Amazon Web Services (AWS)**
+## `06` — ECOMMERCE & MARKETPLACE ECOSYSTEM
 
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
-![EC2](https://img.shields.io/badge/EC2-FF9900?style=for-the-badge&logo=amazonec2&logoColor=white)
-![S3](https://img.shields.io/badge/S3-569A31?style=for-the-badge&logo=amazons3&logoColor=white)
-![CloudFront](https://img.shields.io/badge/CloudFront-8C4FFF?style=for-the-badge&logo=amazoncloudfront&logoColor=white)
+Understanding the technical and operational aspects of building and managing online commerce platforms.
 
-AWS services and infrastructure:
+### eCommerce Development
 
-- **Amazon EC2:** Virtual server provisioning, application hosting, and server management.
-- **Amazon RDS:** Managed relational database hosting and configuration.
-- **Amazon S3:** Object storage, file storage, and static assets.
-- **Amazon CloudFront:** Content delivery and CDN configuration.
-- **AWS Amplify:** Frontend application hosting and deployment.
-- **AWS Elastic Beanstalk:** Application deployment and environment management.
-- **AWS IAM:** Identity and access management concepts.
-- Environment variables, application configuration, and deployment troubleshooting.
-- Cloud hosting, domain configuration, and infrastructure cost awareness.
+- Custom eCommerce website development.
+- Product catalogue and category management.
+- Product information and pricing workflows.
+- Shopping cart and checkout functionality.
+- Order processing and inventory workflows.
+- Payment gateway and shipping integration.
+- Customer communication and notification workflows.
+- Responsive storefront development.
 
-**Other Cloud & Deployment Platforms**
+### Marketplace Platforms
 
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-![Railway](https://img.shields.io/badge/Railway-0B0D0E?style=for-the-badge&logo=railway&logoColor=white)
-![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)
-![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+<div align="center">
 
-- Vercel frontend deployment.
-- Railway backend hosting.
-- Netlify and Render deployment.
-- Cloudinary media and image management.
-- Docker containerization fundamentals.
-- Domain management, DNS configuration, and deployment environments.
-- Application hosting, monitoring, and troubleshooting.
+<img src="https://img.shields.io/badge/Amazon_Seller_Central-FF9900?style=for-the-badge&logo=amazon&logoColor=white"/>
+<img src="https://img.shields.io/badge/Flipkart_Seller_Hub-2874F0?style=for-the-badge&logo=flipkart&logoColor=white"/>
+<img src="https://img.shields.io/badge/Shopify-7AB55C?style=for-the-badge&logo=shopify&logoColor=white"/>
 
-## 06. eCommerce Development & Platform Integrations
+</div>
 
-Experience across eCommerce application development, online store operations, payment workflows, shipping services, and marketplace ecosystems.
+- Amazon Seller Central operations and product listings.
+- Flipkart Seller Hub and catalogue management.
+- Shopify ecosystem familiarity.
+- Product titles, descriptions, attributes, and SKU management.
+- Keyword research and listing optimisation.
+- Pricing, discounts, and promotional activities.
+- Product catalogue quality and listing compliance.
+- Order and fulfilment workflows.
 
-**eCommerce Platforms & Ecosystems**
+---
 
-![Shopify](https://img.shields.io/badge/Shopify-7AB55C?style=for-the-badge&logo=shopify&logoColor=white)
-![Amazon](https://img.shields.io/badge/Amazon_Seller_Central-FF9900?style=for-the-badge&logo=amazon&logoColor=white)
-![Flipkart](https://img.shields.io/badge/Flipkart-2874F0?style=for-the-badge&logo=flipkart&logoColor=white)
+## `07` — THIRD-PARTY INTEGRATIONS
 
-- eCommerce website development and administration.
-- Product catalogue and inventory management.
-- Product attributes, categories, pricing, and SKU management.
-- Product listing creation and catalogue optimisation.
-- Order management and fulfilment workflows.
-- Marketplace account and seller portal operations.
-- Product content, keyword research, and listing SEO.
-- Marketplace promotions and discount management.
-- Seller performance and listing quality monitoring.
+Connecting applications with payment providers, logistics services, communication platforms, and external APIs.
 
-**Marketplace Operations**
+### Payment & Checkout
 
-- Amazon Seller Central.
-- Flipkart Seller Hub.
-- Shopify ecosystem.
-- Product listing, content optimisation, and catalogue management.
-- Marketplace promotions, pricing, and keyword optimisation.
-- Order processing, shipping coordination, and seller operations.
+<img src="https://img.shields.io/badge/Razorpay-0C2451?style=for-the-badge&logo=razorpay&logoColor=white"/>
+<img src="https://img.shields.io/badge/GoKwik-2563EB?style=for-the-badge"/>
 
-## 07. Payment Gateway & Checkout Integrations
-
-![Razorpay](https://img.shields.io/badge/Razorpay-0C2451?style=for-the-badge&logo=razorpay&logoColor=white)
-
-- Razorpay payment gateway integration.
-- Payment order creation and checkout workflows.
-- Payment verification and webhook handling.
-- Transaction status management.
-- Checkout integration and payment troubleshooting.
+- Payment gateway integration.
+- Checkout workflows and payment order creation.
+- Payment verification concepts.
+- Webhook handling and transaction status workflows.
+- Checkout and payment troubleshooting.
 - GoKwik checkout ecosystem familiarity.
-- Secure payment workflow concepts and transaction handling.
 
-## 08. Shipping, Logistics & Fulfilment Integrations
+### Shipping & Logistics
 
-- Shiprocket integration and shipping workflows.
-- Delhivery logistics and shipment operations.
-- Shipping rate and serviceability checks.
-- Shipment creation and tracking workflows.
-- Courier allocation and fulfilment coordination.
+<img src="https://img.shields.io/badge/Shiprocket-5B43D6?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Delhivery-E53935?style=for-the-badge"/>
+
+- Shipping API integration.
+- Shipping rate and serviceability workflows.
+- Shipment creation and tracking.
+- Courier and fulfilment coordination.
 - Order status updates and webhook concepts.
-- Shipping label and delivery workflow management.
+- Shipping and delivery workflow management.
 
-## 09. Communication, Email & Messaging Integrations
+### Email, SMS & Messaging
 
-**Email Services**
+<img src="https://img.shields.io/badge/Resend-000000?style=for-the-badge&logo=resend&logoColor=white"/>
+<img src="https://img.shields.io/badge/MSG91-2563EB?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/SMTP-64748B?style=for-the-badge"/>
 
-- Resend API.
-- SMTP configuration and email delivery.
 - Transactional email integration.
-- Email notifications and automated communication.
-- Domain and sender email configuration.
-- Google Workspace and business email ecosystem.
+- SMTP configuration and email delivery.
+- Automated email notifications.
+- MSG91 messaging ecosystem.
+- SMS and OTP workflow concepts.
+- Customer communication and notification services.
+- Business email configuration.
 
-**Messaging & Notifications**
+---
 
-- MSG91 messaging platform.
-- SMS notification integration.
-- OTP and verification workflow concepts.
-- Automated customer notifications.
-- API-based communication services.
+## `08` — DIGITAL MARKETING & GROWTH TECHNOLOGIES
 
-## 10. Digital Marketing & Advertising
+### Advertising Platforms
 
-**Advertising Platforms**
+<img src="https://img.shields.io/badge/Google_Ads-4285F4?style=for-the-badge&logo=googleads&logoColor=white"/>
+<img src="https://img.shields.io/badge/Meta_Ads-0866FF?style=for-the-badge&logo=meta&logoColor=white"/>
 
-![Google Ads](https://img.shields.io/badge/Google_Ads-4285F4?style=for-the-badge&logo=googleads&logoColor=white)
-![Meta](https://img.shields.io/badge/Meta_Ads-0668E1?style=for-the-badge&logo=meta&logoColor=white)
-
-- Meta Ads and Facebook/Instagram advertising ecosystem.
-- Google Ads platform familiarity.
-- Campaign setup and configuration.
-- Audience targeting and campaign objectives.
-- Advertising creatives and promotional content coordination.
-- Traffic generation and conversion-focused campaigns.
+- Google Ads platform and campaign management familiarity.
+- Meta Ads and Facebook/Instagram advertising.
+- Campaign configuration and audience targeting.
+- Advertising creatives and promotional coordination.
 - Campaign monitoring and performance analysis.
+- Traffic generation and conversion-focused campaigns.
 
-**eCommerce Marketing**
+### eCommerce Growth & Marketplace Optimisation
 
 - Product keyword research.
-- Marketplace search optimisation.
+- Marketplace search visibility.
 - Product title and description optimisation.
-- Listing visibility and catalogue quality.
-- Promotional pricing and discount strategies.
-- Product advertising and marketplace promotion.
-- Conversion and sales performance monitoring.
-
-## 11. AI & Automation
-
-- AI-assisted software development.
-- Generative AI tools and development workflows.
-- AI-assisted debugging and code optimisation.
-- API-based automation concepts.
-- Workflow automation and productivity improvements.
-- Exploring AI integration into modern web applications.
-
-## 12. Development Tools & Version Control
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-
-- Git branching and version control.
-- GitHub repository management.
-- IntelliJ IDEA and Visual Studio Code.
-- Maven project management.
-- API testing and debugging.
-- Application deployment and maintenance.
+- Product listing SEO.
+- Promotional pricing and discounts.
+- Marketplace advertising and product promotions.
+- Catalogue quality and conversion optimisation.
 
 ---
 
-# FEATURED PROJECTS
+## `09` — AI, AUTOMATION & EMERGING TECHNOLOGIES
 
-## 01 — VINZINO | Fashion eCommerce Platform
-
-A modern eCommerce platform built to deliver an engaging online shopping experience, featuring fashion collections for weddings, festivals, parties, and other occasions.
-
-**Technology Stack:** Next.js · React.js · Java · Spring Boot · MySQL
-
-**Key Areas:** eCommerce development · Product catalogue · Shopping workflows · Backend APIs · Payment and shipping integrations.
-
-![VINZINO Project](assets/projects/vinzino.png)
-
-[Visit Live Website](https://vinzino.in)
-
-**Source Code:** Private Repository
+- Generative AI tools and AI-assisted development.
+- AI-assisted debugging and development workflows.
+- API-driven automation concepts.
+- Business process automation.
+- Workflow optimisation.
+- Exploring AI integration into modern applications.
 
 ---
 
-## 02 — MrVistaarNet | Corporate Website
+## `10` — SELECTED PROJECTS
 
-A professional corporate website developed to establish a strong digital presence, communicate business capabilities, and showcase services and projects.
+A selection of digital products and platforms developed across eCommerce, corporate web development, and business management.
 
-**Technology:** Web Development · Responsive UI · Modern Frontend Technologies
+### 01 / VINZINO
 
-![MrVistaarNet Website](assets/projects/mrvistaarnet.png)
+**Fashion eCommerce Platform**
 
-[Visit Website](https://mrvistaarnet.com)
+A modern online fashion shopping platform featuring curated collections for weddings, festivals, parties, and special occasions.
 
-**Source Code:** Private Repository
+<img src="assets/projects/vinzino.png" width="100%" alt="VINZINO eCommerce website"/>
+
+**Technology:** Next.js · React.js · Java · Spring Boot · MySQL
+
+**Focus:** Storefront development, product catalogue, shopping workflows and commerce integrations.
+
+<a href="https://vinzino.in"><img src="https://img.shields.io/badge/VISIT_LIVE_WEBSITE-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
+
+**Source Code:** Private
 
 ---
 
-## 03 — MrVistaarNet | Internal Business Dashboard
+### 02 / MRVISTAARNET
 
-An internal dashboard developed to support business administration and employee management workflows.
+**Corporate Website**
+
+A professional corporate website presenting business services, digital capabilities, company information, and portfolio experiences.
+
+<img src="assets/projects/mrvistaarnet.png" width="100%" alt="MrVistaarNet corporate website"/>
+
+**Focus:** Corporate web development, responsive interfaces and digital brand presence.
+
+<a href="https://mrvistaarnet.com"><img src="https://img.shields.io/badge/VISIT_WEBSITE-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
+
+**Source Code:** Private
+
+---
+
+### 03 / MRVISTAARNET INTERNAL DASHBOARD
+
+**Business & Employee Management Dashboard**
+
+An internal business dashboard designed to support employee management, HR workflows, attendance tracking, and administrative operations.
+
+<img src="assets/projects/internal-dashboard.png" width="100%" alt="MrVistaarNet internal dashboard"/>
 
 **Technology:** React.js
 
-**Key Areas:** HR management · Attendance tracking · Employee data · Reporting · Administrative workflows.
+**Focus:** Dashboard interfaces, employee workflows, reporting and business administration.
 
-![MrVistaarNet Dashboard](assets/projects/internal-dashboard.png)
+<a href="https://mr-vistaar-net-dashboard.netlify.app/login"><img src="https://img.shields.io/badge/VIEW_DASHBOARD-2563EB?style=for-the-badge&logo=netlify&logoColor=white"/></a>
 
-[View Dashboard](https://mr-vistaar-net-dashboard.netlify.app/login)
-
-**Source Code:** Private Repository
+**Source Code:** Private
 
 ---
 
-## 04 — Medvastr | Medical Apparel eCommerce Platform
+### 04 / MEDVASTR
 
-A modern eCommerce platform developed for professional medical apparel, featuring product discovery, category-based browsing, and online shopping experiences.
+**Medical Apparel eCommerce Platform**
+
+A modern digital shopping experience for professional medical apparel, featuring product discovery, category-based browsing, and online shopping.
+
+<img src="assets/projects/medvastr.png" width="100%" alt="Medvastr eCommerce website"/>
 
 **Technology:** Next.js · React.js
 
-**Key Areas:** eCommerce frontend · Product discovery · Responsive interfaces · Online shopping workflows.
+**Focus:** eCommerce frontend, product discovery, responsive interfaces and shopping workflows.
 
-![Medvastr Project](assets/projects/medvastr.png)
+<a href="https://medvarn.com"><img src="https://img.shields.io/badge/VISIT_LIVE_WEBSITE-059669?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
 
-[Visit Live Website](https://medvarn.com)
-
-**Source Code:** Private Repository
+**Source Code:** Private
 
 ---
 
-# ENGINEERING & BUSINESS CAPABILITIES
+## `11` — ENGINEERING APPROACH
 
-| Domain | Capabilities |
-|---|---|
-| Full Stack Development | Frontend, backend, APIs, databases |
-| Cloud Infrastructure | AWS, EC2, RDS, S3, CloudFront |
-| Deployment | Vercel, Railway, Netlify, Docker |
-| eCommerce | Store development, catalogue, checkout |
-| Payments | Razorpay, payment workflows |
-| Logistics | Shiprocket, Delhivery |
-| Communication | Email, SMTP, MSG91 |
-| Marketplaces | Amazon, Flipkart, Shopify ecosystem |
-| Digital Marketing | Meta Ads, Google Ads, marketplace SEO |
-| Automation | API integrations, notifications, AI-assisted workflows |
+| Principle | Approach |
+|:---|:---|
+| Architecture | Maintainable and scalable application structure |
+| Development | Reusable components and modular backend services |
+| Integration | Reliable third-party API connectivity |
+| Data | Structured database design and data consistency |
+| Deployment | Practical cloud and hosting solutions |
+| Performance | Application efficiency and optimisation |
+| Operations | Monitoring, troubleshooting and maintenance |
 
 ---
 
-# PROFESSIONAL APPROACH
+## `12` — LET'S CONNECT
 
-I believe successful software development is not only about writing code. It is about understanding business requirements, designing reliable systems, integrating the right technologies, and delivering solutions that work in real-world environments.
+Interested in software engineering, full stack development, cloud infrastructure, eCommerce technologies, and building practical digital products.
 
-My focus is on:
+<div align="center">
 
-- Building scalable and maintainable applications.
-- Developing reliable backend services and REST APIs.
-- Designing responsive and intuitive user interfaces.
-- Connecting applications with third-party platforms.
-- Deploying applications using modern cloud infrastructure.
-- Improving system performance and operational efficiency.
-- Understanding the complete digital commerce lifecycle.
+<a href="https://github.com/vickyyadav16">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
----
+<!-- Add your LinkedIn URL when ready -->
+<!-- Add your professional email when ready -->
 
-# CONNECT WITH ME
+<br/><br/>
 
-**GitHub:** [github.com/vickyyadav16](https://github.com/vickyyadav16)
+### BUILD. INTEGRATE. DEPLOY. INNOVATE.
 
-**Portfolio Projects:** Explore the featured projects above.
+*Turning technical ideas into meaningful digital solutions.*
 
----
+</div>
 
-<p align="center">
-  <b>BUILD • INTEGRATE • DEPLOY • INNOVATE</b>
-  <br/>
-  Engineering digital solutions that connect technology with business.
-</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,50:172554,100:0B1120&height=110&section=footer" width="100%"/>
+
