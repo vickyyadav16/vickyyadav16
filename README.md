@@ -360,16 +360,26 @@ A modern digital shopping experience for professional medical apparel, featuring
 
 Interested in software engineering, full stack development, cloud infrastructure, eCommerce technologies, and building practical digital products.
 
-<div align="center">
+\<div align="center">
 
-<a href="https://github.com/vickyyadav16">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+\<a href="[https://github.com/vickyyadav16](https://github.com/vickyyadav16)"> \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a> \<a href="[https://www.linkedin.com/in/vickyydv/](https://www.linkedin.com/in/vickyydv/)"> \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/> \</a> \<a href="mailto\:vicky.yadav16\@outlook.com"> \<img src="[https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=microsoftoutlook&logoColor=white](https://img.shields.io/badge/Email-D14836?style=for-the-badge\&logo=microsoftoutlook\&logoColor=white)"/> \</a>
 
-<!-- Add your LinkedIn URL when ready -->
-<!-- Add your professional email when ready -->
+\<br/>\<br/>
 
-<br/><br/>
+**GitHub:** [github.com/vickyyadav16](https://github.com/vickyyadav16)
+
+**LinkedIn:** [linkedin.com/in/vickyydv](https://www.linkedin.com/in/vickyydv/)
+
+**Email:** [vicky.yadav16@outlook.com](mailto\:vicky.yadav16@outlook.com)
+
+\<br/>
+
+### BUILD. INTEGRATE. DEPLOY. INNOVATE.
+
+*Turning technical ideas into meaningful digital solutions.*
+
+\</div>
+
 
 ### BUILD. INTEGRATE. DEPLOY. INNOVATE.
 
